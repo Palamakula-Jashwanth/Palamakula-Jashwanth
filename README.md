@@ -1,16 +1,18 @@
-## Hi there 👋
+# 💫 About Me:
+# Hi, I'm Jashwanth 👋<br><br>🎓 Computer Science Engineering Undergraduate  <br>💻 Frontend / Full-Stack Developer | Product-Focused Builder  <br>📍 Hyderabad, India<br><br>I’m a CSE student passionate about building **scalable, user-focused web applications**.  <br>I enjoy working across **frontend, backend, and product features**, especially where **UX, accessibility, and real-world use cases** matter.<br><br>---<br><br>## 🚀 What I Do<br>- Build responsive, component-based web applications<br>- Develop full-stack systems with authentication & dashboards<br>- Experiment with **voice-enabled and AI-assisted interfaces**<br>- Translate product ideas into working software<br><br>---<br><br>## 🛠 Tech Stack<br><br>**Languages:**  <br>JavaScript (ES6), Python, C, C++, SQL, Java (Basic)<br><br>**Frontend:**  <br>React.js, HTML, CSS, Responsive UI, Component Architecture<br><br>**Backend & Databases:**  <br>Node.js, PHP, MySQL, Python<br><br>**Tools & Platforms:**  <br>Git, GitHub, Docker, CI/CD, VS Code, Power BI (Basic)<br><br>**Core CS:**  <br>OOP, DBMS, DSA, Operating Systems, Computer Networks<br><br>---<br><br>## 📌 Featured Projects<br><br>### 📧 JMail – Gmail Clone with Voice Assistance<br>🔹 Full-stack email application inspired by Gmail  <br>🔹 Voice-based login, email composition & reading  <br>🔹 JavaScript Web Speech APIs (Speech-to-Text & Text-to-Speech)  <br>🔹 PHP + MySQL backend for secure email handling  <br><br>**Focus:** Accessibility, product thinking, frontend-backend integration<br><br>---<br><br>### 🛒 Online Goods Exchange & Reselling Platform<br>🔹 Platform for exchanging and reselling goods affordably  <br>🔹 Authentication, role-based access & admin dashboards  <br>🔹 Responsive UI with reusable components  <br><br>**Focus:** Scalability, usability, real-world workflows<br><br>---<br><br>### 🚨 Criminal Detection & Monitoring Web App<br>🔹 Surveillance-based detection dashboards  <br>🔹 Data visualization & performance-focused UI  <br>🔹 Backend-integrated detection records  <br><br>**Focus:** Public safety use cases, clean UI, data presentation<br><br>---<br><br>## 📈 Currently Learning<br>- Advanced React patterns<br>- Backend scalability<br>- DevOps fundamentals<br>- AI-assisted product features<br><br>---<br><br>## 📫 Let’s Connect<br>- 📧 Email: iamjashwanth07@gmail.com  <br>- 💼 LinkedIn: *(add your LinkedIn URL here)*  <br>- 🧑‍💻 GitHub: https://github.com/iamjashwanth07<br>
 
-<!--
-**Palamakula-Jashwanth/Palamakula-Jashwanth** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+## 🌐 Socials:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/palamakula-jashwanth) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:iamjashwanth07@gmail.com) 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# 💻 Tech Stack:
+![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.vercel.app/api?username=Palamakula-Jashwanth&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://nirzak-streak-stats.vercel.app/?user=Palamakula-Jashwanth&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=Palamakula-Jashwanth&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+
+---
+[![](https://visitcount.itsvg.in/api?id=Palamakula-Jashwanth&icon=0&color=0)](https://visitcount.itsvg.in)
+
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
